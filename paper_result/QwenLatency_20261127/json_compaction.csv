@@ -1,0 +1,454 @@
+task,seed,request_id,predicate,goals,image_count,input_sha256,port,arm,trial,warmup,isolated,valid,goal_coverage,latency_ms,queue_ms,ttft_ms,decode_ms,running_before,input_tokens,output_tokens,finish_reason,response
+1,100,6,held,2,4,b98aa0b8b2def194dcaa0ea2b616ac07a499f8af8280d428b9235a1b15ee2c34,8002,compact,1,1,0,1,1,9987.428,,782.6923159882426,9153.30950729549,7.0,1473,134,stop,"{""judgments"":[{""step"":2,""outcome"":""true"",""support"":[{""facet"":""identity"",""refs"":[""wrist_592""]},{""facet"":""effect"",""refs"":[""wrist_592""]}],""summary"":""The tomato sauce is held in the gripper, as seen in the wrist view.""},{""step"":3,""outcome"":""false"",""support"":[{""facet"":""contradiction"",""refs"":[""front_600""]},{""facet"":""contradiction"",""refs"":[""wrist_600""]}],""summary"":""The tomato sauce is still held by the robot and has not been placed in the basket.""}]}"
+1,100,6,held,2,4,b98aa0b8b2def194dcaa0ea2b616ac07a499f8af8280d428b9235a1b15ee2c34,8002,baseline,1,1,0,1,1,15323.835,,776.7848949879408,14502.762199845165,7.0,1473,230,stop,"{
+  ""judgments"": [
+    {
+      ""step"": 2,
+      ""outcome"": ""true"",
+      ""support"": [
+        {
+          ""facet"": ""identity"",
+          ""refs"": [
+            ""wrist_600""
+          ]
+        },
+        {
+          ""facet"": ""effect"",
+          ""refs"": [
+            ""wrist_600""
+          ]
+        }
+      ],
+      ""summary"": ""The tomato sauce can is held between the gripper fingers, as seen in the wrist view.""
+    },
+    {
+      ""step"": 3,
+      ""outcome"": ""false"",
+      ""support"": [
+        {
+          ""facet"": ""contradiction"",
+          ""refs"": [
+            ""front_600""
+          ]
+        }
+      ],
+      ""summary"": ""The tomato sauce can is still held by the robot arm and has not been placed in the basket.""
+    }
+  ]
+}"
+1,100,6,held,2,4,b98aa0b8b2def194dcaa0ea2b616ac07a499f8af8280d428b9235a1b15ee2c34,8002,baseline,1,0,0,1,1,17003.851,,750.3113839775324,16211.77487494424,2.0,1473,230,stop,"{
+  ""judgments"": [
+    {
+      ""step"": 2,
+      ""outcome"": ""true"",
+      ""support"": [
+        {
+          ""facet"": ""identity"",
+          ""refs"": [
+            ""wrist_600""
+          ]
+        },
+        {
+          ""facet"": ""effect"",
+          ""refs"": [
+            ""wrist_600""
+          ]
+        }
+      ],
+      ""summary"": ""The tomato sauce can is held between the gripper fingers, as seen in the wrist view.""
+    },
+    {
+      ""step"": 3,
+      ""outcome"": ""false"",
+      ""support"": [
+        {
+          ""facet"": ""contradiction"",
+          ""refs"": [
+            ""front_600""
+          ]
+        }
+      ],
+      ""summary"": ""The tomato sauce can is still held by the robot arm and has not been placed in the basket.""
+    }
+  ]
+}"
+1,100,6,held,2,4,b98aa0b8b2def194dcaa0ea2b616ac07a499f8af8280d428b9235a1b15ee2c34,8002,compact,1,0,0,1,1,10835.335,,712.2370759025216,10077.298923861235,0.0,1473,142,stop,"{""judgments"":[{""step"":2,""outcome"":""true"",""support"":[{""facet"":""identity"",""refs"":[""wrist_592"",""wrist_600""]},{""facet"":""effect"",""refs"":[""wrist_600""]}],""summary"":""The tomato sauce can is held between the gripper fingers, as seen in the wrist view.""},{""step"":3,""outcome"":""false"",""support"":[{""facet"":""contradiction"",""refs"":[""front_600""]},{""facet"":""identity"",""refs"":[""wrist_600""]}],""summary"":""The tomato sauce can is still held by the robot and has not been placed in the basket.""}]}"
+1,100,4,placed,1,10,2f4b9481c87216111e51ae5ff1f18f89e34e8f0cacee56f794682a60f443b3ed,8002,compact,1,0,0,1,1,3335.126,,1084.6293293870986,2208.9705215767026,3.0,1995,54,stop,"{""judgments"":[{""step"":1,""outcome"":""false"",""support"":[],""summary"":""The cookies remain on the table in front_363, and the gripper is empty in wrist_363, contradicting the goal.""}]}"
+1,100,4,placed,1,10,2f4b9481c87216111e51ae5ff1f18f89e34e8f0cacee56f794682a60f443b3ed,8002,baseline,1,0,0,1,1,16455.9,,1050.2237570472062,15354.301202576607,0.0,1995,179,stop,"{
+  ""judgments"": [
+    {
+      ""step"": 1,
+      ""outcome"": ""unknown"",
+      ""support"": [
+        {
+          ""facet"": ""identity"",
+          ""refs"": [
+            ""wrist_363""
+          ]
+        },
+        {
+          ""facet"": ""release"",
+          ""refs"": [
+            ""wrist_363""
+          ]
+        },
+        {
+          ""facet"": ""destination"",
+          ""refs"": [
+            ""front_363""
+          ]
+        }
+      ],
+      ""summary"": ""The cookies are held in the gripper above the basket, but the object has not yet separated from the fingers to complete the placement.""
+    }
+  ]
+}"
+2,100,2,held,2,10,55df71c64ff9f1d7498cf5e485149e2bf1a37e8cbebbb5219cc0009f87b4d57b,8002,baseline,1,0,0,1,1,19300.983,,1142.2370309010148,18107.68582113087,7.0,2058,245,stop,"{
+  ""judgments"": [
+    {
+      ""step"": 0,
+      ""outcome"": ""true"",
+      ""support"": [
+        {
+          ""facet"": ""identity"",
+          ""refs"": [
+            ""wrist_118"",
+            ""wrist_175""
+          ]
+        },
+        {
+          ""facet"": ""effect"",
+          ""refs"": [
+            ""wrist_175""
+          ]
+        }
+      ],
+      ""summary"": ""The butter box is held between the gripper fingers, as seen in the wrist view at step 175.""
+    },
+    {
+      ""step"": 1,
+      ""outcome"": ""false"",
+      ""support"": [
+        {
+          ""facet"": ""contradiction"",
+          ""refs"": [
+            ""wrist_175""
+          ]
+        }
+      ],
+      ""summary"": ""The butter box is still held in the gripper and has not been placed in the basket.""
+    }
+  ]
+}"
+2,100,2,held,2,10,55df71c64ff9f1d7498cf5e485149e2bf1a37e8cbebbb5219cc0009f87b4d57b,8002,compact,1,0,0,1,1,13425.849,,1141.762332059443,12239.746681880206,6.0,2058,190,stop,"{""judgments"":[{""step"":0,""outcome"":""true"",""support"":[{""facet"":""identity"",""refs"":[""wrist_118"",""wrist_127"",""wrist_151"",""wrist_163"",""wrist_175""]},{""facet"":""effect"",""refs"":[""wrist_175""]}],""summary"":""The butter box is held between the gripper fingers, as seen in the wrist view at step 175.""},{""step"":1,""outcome"":""false"",""support"":[{""facet"":""contradiction"",""refs"":[""front_175"",""wrist_175""]},{""facet"":""identity"",""refs"":[""wrist_175""]}],""summary"":""The butter box is still held in the gripper and has not been placed in the basket, as shown in the front and wrist views at step 175.""}]}"
+3,100,2,placed,1,10,ada73b4f7c5804bced5c921e16c2cb17547f16ab1d8042cb06a677ed4511be21,8002,compact,1,0,0,1,1,9976.7,,1081.096398178488,8852.568891830742,1.0,1996,110,stop,"{""judgments"":[{""step"":1,""outcome"":""unknown"",""support"":[{""facet"":""identity"",""refs"":[""wrist_208"",""wrist_238"",""wrist_253""]},{""facet"":""release"",""refs"":[""wrist_268""]},{""facet"":""destination"",""refs"":[""front_268""]}],""summary"":""The cream box is held in the gripper and positioned over the basket, but the object is not clearly separated from the fingers in the latest view.""}]}"
+3,100,2,placed,1,10,ada73b4f7c5804bced5c921e16c2cb17547f16ab1d8042cb06a677ed4511be21,8002,baseline,1,0,0,1,1,14828.673,,1089.5766778849065,13180.016533005983,1.0,1996,176,stop,"{
+  ""judgments"": [
+    {
+      ""step"": 1,
+      ""outcome"": ""unknown"",
+      ""support"": [
+        {
+          ""facet"": ""identity"",
+          ""refs"": [
+            ""wrist_268""
+          ]
+        },
+        {
+          ""facet"": ""release"",
+          ""refs"": [
+            ""wrist_268""
+          ]
+        },
+        {
+          ""facet"": ""destination"",
+          ""refs"": [
+            ""front_268""
+          ]
+        }
+      ],
+      ""summary"": ""The cream box is held in the gripper above the basket, but the release and final placement are not yet visible.""
+    }
+  ]
+}"
+7,100,1,held,2,4,60f745a40e6365e52bb851fe79c191eb9c4df624fd62b610541795cc1e78c61e,8002,baseline,1,0,0,1,1,18213.809,,2284.443189855665,15885.909873060882,4.0,1521,260,stop,"{
+  ""judgments"": [
+    {
+      ""step"": 0,
+      ""outcome"": ""unknown"",
+      ""support"": [
+        {
+          ""facet"": ""identity"",
+          ""refs"": [
+            ""wrist_119"",
+            ""wrist_126""
+          ]
+        },
+        {
+          ""facet"": ""effect"",
+          ""refs"": [
+            ""front_119"",
+            ""front_126""
+          ]
+        }
+      ],
+      ""summary"": ""The object is held in the gripper, but it cannot be lifted clear of the table surface to confirm a successful pickup.""
+    },
+    {
+      ""step"": 1,
+      ""outcome"": ""unknown"",
+      ""support"": [
+        {
+          ""facet"": ""effect"",
+          ""refs"": [
+            ""front_119"",
+            ""front_126""
+          ]
+        }
+      ],
+      ""summary"": ""The bottle is not visibly tilted toward the frypan, so the pouring action is not observed.""
+    }
+  ]
+}"
+7,100,1,held,2,4,60f745a40e6365e52bb851fe79c191eb9c4df624fd62b610541795cc1e78c61e,8002,compact,1,0,0,1,1,11195.566,,761.6849797777832,10391.519730910659,1.0,1521,160,stop,"{""judgments"":[{""step"":0,""outcome"":""unknown"",""support"":[{""facet"":""identity"",""refs"":[""wrist_119"",""wrist_126""]},{""facet"":""effect"",""refs"":[""front_119"",""front_126""]}],""summary"":""The tomato sauce bottle is held in the gripper, but it is not lifted clear of the table surface.""},{""step"":1,""outcome"":""false"",""support"":[{""facet"":""identity"",""refs"":[""wrist_119"",""wrist_126""]},{""facet"":""effect"",""refs"":[""front_119"",""front_126""]}],""summary"":""The tomato sauce bottle is not tilted toward the frypan, so the pour did not occur.""}]}"
+7,100,4,poured,2,10,4259c413ad412a981eb96892dd0819c7b74eaa8ca98725bcf58234c8b81105bc,8002,compact,1,0,0,1,1,15422.801,,1103.9292882196605,14272.165270987898,0.0,2118,169,stop,"{""judgments"":[{""step"":1,""outcome"":""unknown"",""support"":[{""facet"":""identity"",""refs"":[""front_200"",""wrist_200""]},{""facet"":""effect"",""refs"":[""front_200"",""wrist_200""]}],""summary"":""The tomato sauce bottle is held in the gripper, but the images do not show a clear tilt cycle aimed at the frypan.""},{""step"":2,""outcome"":""unknown"",""support"":[{""facet"":""identity"",""refs"":[""front_245"",""wrist_245""]},{""facet"":""effect"",""refs"":[""front_245"",""wrist_245""]}],""summary"":""The bottle remains held in the gripper, but no second pouring cycle is visible in the provided frames.""}]}"
+7,100,4,poured,2,10,4259c413ad412a981eb96892dd0819c7b74eaa8ca98725bcf58234c8b81105bc,8002,baseline,1,0,0,1,1,32283.181,,1196.6636716388166,31034.36258994043,7.0,2118,432,stop,"{
+  ""judgments"": [
+    {
+      ""step"": 1,
+      ""outcome"": ""unknown"",
+      ""support"": [
+        {
+          ""facet"": ""identity"",
+          ""refs"": [
+            ""wrist_200"",
+            ""wrist_222"",
+            ""wrist_226"",
+            ""wrist_234"",
+            ""wrist_245""
+          ]
+        },
+        {
+          ""facet"": ""effect"",
+          ""refs"": [
+            ""front_200"",
+            ""front_222"",
+            ""front_226"",
+            ""front_234"",
+            ""front_245""
+          ]
+        }
+      ],
+      ""summary"": ""The tomato sauce bottle is held in the gripper, but no clear tilt or pouring motion toward the frypan is visible in the provided frames.""
+    },
+    {
+      ""step"": 2,
+      ""outcome"": ""unknown"",
+      ""support"": [
+        {
+          ""facet"": ""identity"",
+          ""refs"": [
+            ""wrist_200"",
+            ""wrist_222"",
+            ""wrist_226"",
+            ""wrist_234"",
+            ""wrist_245""
+          ]
+        },
+        {
+          ""facet"": ""effect"",
+          ""refs"": [
+            ""front_200"",
+            ""front_222"",
+            ""front_226"",
+            ""front_234"",
+            ""front_245""
+          ]
+        }
+      ],
+      ""summary"": ""The tomato sauce bottle is held in the gripper, but no clear tilt or pouring motion toward the frypan is visible in the provided frames.""
+    }
+  ]
+}"
+7,100,5,poured,2,10,70e2f79d6d816fa5dd14b1cd04823114ff168fa48ab4c3611f4f3726712dce8b,8002,baseline,1,0,0,1,1,20838.391,,1170.0194058939815,19616.822869051248,7.0,2117,280,stop,"{
+  ""judgments"": [
+    {
+      ""step"": 1,
+      ""outcome"": ""unknown"",
+      ""support"": [
+        {
+          ""facet"": ""identity"",
+          ""refs"": [
+            ""wrist_200""
+          ]
+        },
+        {
+          ""facet"": ""effect"",
+          ""refs"": [
+            ""front_200""
+          ]
+        }
+      ],
+      ""summary"": ""The tomato sauce bottle is held in the gripper, but no clear tilt or pouring motion toward the frypan is visible in the provided frames.""
+    },
+    {
+      ""step"": 2,
+      ""outcome"": ""unknown"",
+      ""support"": [
+        {
+          ""facet"": ""identity"",
+          ""refs"": [
+            ""wrist_295""
+          ]
+        },
+        {
+          ""facet"": ""effect"",
+          ""refs"": [
+            ""front_295""
+          ]
+        }
+      ],
+      ""summary"": ""The bottle remains held in the gripper near the table, with no visible evidence of a second pouring cycle or a return to an upright position.""
+    }
+  ]
+}"
+7,100,5,poured,2,10,70e2f79d6d816fa5dd14b1cd04823114ff168fa48ab4c3611f4f3726712dce8b,8002,compact,1,0,0,1,1,14025.98,,1158.2571775652468,12826.394674368203,7.0,2117,202,stop,"{""judgments"":[{""step"":1,""outcome"":""unknown"",""support"":[{""facet"":""identity"",""refs"":[""front_200"",""wrist_200""]},{""facet"":""effect"",""refs"":[""front_200"",""wrist_200""]}],""summary"":""The tomato sauce bottle is held in the gripper, but no clear tilt or pouring motion toward the frypan is visible in the provided frames.""},{""step"":2,""outcome"":""unknown"",""support"":[{""facet"":""identity"",""refs"":[""front_295"",""wrist_295""]},{""facet"":""effect"",""refs"":[""front_295"",""wrist_295""]},{""facet"":""prior_grasp"",""refs"":[""front_200"",""wrist_200""]}],""summary"":""The bottle is still held in the gripper, but no second pouring cycle or distinct tilt toward the frypan is observed in the latest images.""}]}"
+8,100,7,placed,1,10,81e66368153f7c51bec937671a7db65aa44e676a726f5a2e083631961b72a8be,8002,compact,1,0,0,1,1,8193.962,,1078.802582807839,7070.963132195175,0.0,2063,80,stop,"{""judgments"":[{""step"":1,""outcome"":""false"",""support"":[{""facet"":""identity"",""refs"":[""wrist_635""]},{""facet"":""contradiction"",""refs"":[""wrist_635""]}],""summary"":""The chocolate is not placed inside the frypan; it is visibly resting on the rim of the handle in the latest view.""}]}"
+8,100,7,placed,1,10,81e66368153f7c51bec937671a7db65aa44e676a726f5a2e083631961b72a8be,8002,baseline,1,0,0,1,1,12640.047,,1120.1479071751237,11476.478293072432,3.0,2063,172,stop,"{
+  ""judgments"": [
+    {
+      ""step"": 1,
+      ""outcome"": ""false"",
+      ""support"": [
+        {
+          ""facet"": ""identity"",
+          ""refs"": [
+            ""wrist_635""
+          ]
+        },
+        {
+          ""facet"": ""release"",
+          ""refs"": [
+            ""wrist_635""
+          ]
+        },
+        {
+          ""facet"": ""destination"",
+          ""refs"": [
+            ""wrist_635""
+          ]
+        }
+      ],
+      ""summary"": ""The chocolate is released and resting on the rim of the frypan, not inside the cavity.""
+    }
+  ]
+}"
+11,100,6,opened,1,7,202ac65323b343669c953bdc51f7f07b87ec636a72fbc48cec1b758086c2b75a,8002,baseline,1,0,0,1,1,11376.504,,989.3389693461359,10345.166515093297,1.0,1909,146,stop,"{
+  ""judgments"": [
+    {
+      ""step"": 0,
+      ""outcome"": ""unknown"",
+      ""support"": [
+        {
+          ""facet"": ""effect"",
+          ""refs"": [
+            ""front_210""
+          ]
+        },
+        {
+          ""facet"": ""aperture"",
+          ""refs"": [
+            ""front_210""
+          ]
+        }
+      ],
+      ""summary"": ""The top drawer is not visibly open in the latest front view, as the panel remains flush with the cabinet frame and no interior is accessible.""
+    }
+  ]
+}"
+11,100,6,opened,1,7,202ac65323b343669c953bdc51f7f07b87ec636a72fbc48cec1b758086c2b75a,8002,compact,1,0,0,1,1,8577.894,,970.5643719062209,7562.996108084917,0.0,1909,80,stop,"{""judgments"":[{""step"":0,""outcome"":""unknown"",""support"":[{""facet"":""effect"",""refs"":[""front_210""]},{""facet"":""aperture"",""refs"":[""front_210""]}],""summary"":""The top drawer panel is visible in the front view, but it is not clearly translated outward from its frame, and the interior is not accessible.""}]}"
+17,100,8,held,2,10,07c92c008a0ba86526bc8b19f36659181f712d9434cf0fc3b48282cd40b1bab7,8002,compact,1,0,0,1,1,12638.394,,1151.7846933566034,11443.824954796582,3.0,2087,170,stop,"{""judgments"":[{""step"":1,""outcome"":""false"",""support"":[{""facet"":""identity"",""refs"":[""wrist_454"",""wrist_473"",""wrist_495"",""wrist_530""]},{""facet"":""contradiction"",""refs"":[""wrist_530""]}],""summary"":""The gripper is not holding the butter, as the object is visibly resting on the table surface in the latest observation.""},{""step"":2,""outcome"":""false"",""support"":[{""facet"":""identity"",""refs"":[""wrist_530""]},{""facet"":""contradiction"",""refs"":[""wrist_530""]}],""summary"":""The butter is not placed in the middle drawer, as it is still visible on the table surface in the latest observation.""}]}"
+17,100,8,held,2,10,07c92c008a0ba86526bc8b19f36659181f712d9434cf0fc3b48282cd40b1bab7,8002,baseline,1,0,0,1,1,22277.561,,1118.3432578109205,21116.767939180136,0.0,2087,311,stop,"{
+  ""judgments"": [
+    {
+      ""step"": 1,
+      ""outcome"": ""false"",
+      ""support"": [
+        {
+          ""facet"": ""identity"",
+          ""refs"": [
+            ""wrist_454"",
+            ""wrist_473"",
+            ""wrist_495"",
+            ""wrist_530""
+          ]
+        },
+        {
+          ""facet"": ""contradiction"",
+          ""refs"": [
+            ""wrist_530""
+          ]
+        }
+      ],
+      ""summary"": ""The gripper is not holding the butter, as the 'BUTTER' box is clearly visible resting on the table surface in the latest observation.""
+    },
+    {
+      ""step"": 2,
+      ""outcome"": ""false"",
+      ""support"": [
+        {
+          ""facet"": ""identity"",
+          ""refs"": [
+            ""wrist_530""
+          ]
+        },
+        {
+          ""facet"": ""contradiction"",
+          ""refs"": [
+            ""front_530""
+          ]
+        }
+      ],
+      ""summary"": ""The butter is not placed in the middle drawer because it is still visible on the table surface in the latest front view.""
+    }
+  ]
+}"
+23,100,1,opened,1,6,39afca95797e43898297e0babf695aef4890385ca8359615ba53775162f140ac,8002,baseline,1,0,0,1,1,8304.167,,894.7988110594451,7365.417507011443,0.0,1767,74,stop,"{""judgments"": [{""step"": 0, ""outcome"": ""true"", ""support"": [{""facet"": ""effect"", ""refs"": [""front_45""]}, {""facet"": ""aperture"", ""refs"": [""wrist_45""]}], ""summary"": ""The microwave door is visibly swung open, revealing the interior cavity.""}]}"
+23,100,1,opened,1,6,39afca95797e43898297e0babf695aef4890385ca8359615ba53775162f140ac,8002,compact,1,0,0,1,1,6712.66,,897.4793441593647,4932.495643850416,2.0,1767,75,stop,"{""judgments"":[{""step"":0,""outcome"":""unknown"",""support"":[{""facet"":""effect"",""refs"":[""front_45""]},{""facet"":""aperture"",""refs"":[""wrist_45""]}],""summary"":""The microwave door is not visibly swung open in the front view, and the wrist view is too close to confirm the interior aperture.""}]}"
+24,100,13,held,2,10,40e96574f3329187db93d3240b5fb5caad9557e4688c4cae1782b862a0a0790c,8002,compact,1,0,0,1,1,13354.207,,1909.5052951015532,11392.71112671122,6.0,2100,171,stop,"{""judgments"":[{""step"":3,""outcome"":""true"",""support"":[{""facet"":""identity"",""refs"":[""wrist_978"",""wrist_1000""]},{""facet"":""effect"",""refs"":[""wrist_1035""]}],""summary"":""The gripper is closed around the blue and yellow popcorn box, which is visibly lifted off the table.""},{""step"":4,""outcome"":""false"",""support"":[{""facet"":""contradiction"",""refs"":[""front_1035"",""wrist_1035""]},{""facet"":""identity"",""refs"":[""wrist_1035""]},{""facet"":""destination"",""refs"":[""front_1035""]}],""summary"":""The popcorn box is still held in the gripper and has not been placed into the microwave.""}]}"
+24,100,13,held,2,10,40e96574f3329187db93d3240b5fb5caad9557e4688c4cae1782b862a0a0790c,8002,baseline,1,0,0,1,1,14661.701,,1158.1164249219,13461.579641792923,7.0,2100,233,stop,"{
+  ""judgments"": [
+    {
+      ""step"": 3,
+      ""outcome"": ""true"",
+      ""support"": [
+        {
+          ""facet"": ""identity"",
+          ""refs"": [
+            ""wrist_1035""
+          ]
+        },
+        {
+          ""facet"": ""effect"",
+          ""refs"": [
+            ""wrist_1035""
+          ]
+        }
+      ],
+      ""summary"": ""The gripper is closed around the blue popcorn box, which is visibly held between the fingers.""
+    },
+    {
+      ""step"": 4,
+      ""outcome"": ""false"",
+      ""support"": [
+        {
+          ""facet"": ""contradiction"",
+          ""refs"": [
+            ""wrist_1035""
+          ]
+        }
+      ],
+      ""summary"": ""The popcorn box is still held in the gripper and has not been placed into the microwave.""
+    }
+  ]
+}"

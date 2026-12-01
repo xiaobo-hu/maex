@@ -41,6 +41,7 @@ if TYPE_CHECKING:
 CLOSED_GRIP_M = 0.006
 OPEN_GRIP_M = 0.077
 GRIPPER_KEYFRAME_DELTA_M = 0.008
+PLACEMENT_SETTLE_STEPS = 5
 
 
 def gripper_width(observation: Observation) -> float | None:
@@ -96,8 +97,8 @@ class ProcedureLibrary(BaseModel):
     def load(cls, path: Path) -> ProcedureLibrary:
         """读取当前 episode 使用的程序库。"""
         library = cls.model_validate_json(path.read_text())
-        if set(library.templates) != set(Predicate):
-            raise ValueError("The procedure library must cover every registered predicate")
+        if not (set(Predicate) - {Predicate.ACTIVATED}) <= library.templates.keys():
+            raise ValueError("The procedure library must cover the core predicates")
         for predicate, template in library.templates.items():
             if predicate == Predicate.PLACED:
                 required = {Facet.IDENTITY, Facet.RELEASE, Facet.DESTINATION}
@@ -350,7 +351,7 @@ class WorkingMemory:
 
     def sample(
         self, active: ActiveTask, *, inspect: bool = False, include_pour: bool = False,
-        appearance_reference: bool = False,
+        appearance_reference: bool = False, settled_placement: bool = False,
     ) -> tuple[ObservationEvent, ...]:
         """选择起点、末帧及与持物、松爪或倾倒有关的关键帧。"""
         timesteps = max(2, self.timesteps - 1) if appearance_reference else self.timesteps
@@ -378,9 +379,18 @@ class WorkingMemory:
         if len(recent) + int(before_grasp is not None) <= timesteps:
             return recent if before_grasp is None else (before_grasp, *recent)
         picks = {recent[-1].sequence: recent[-1]}
+        if settled_placement:
+            settled = next(
+                (frame for frame in reversed(recent)
+                 if frame.sequence <= recent[-1].sequence - PLACEMENT_SETTLE_STEPS),
+                None,
+            )
+            if settled is not None:
+                picks[settled.sequence] = settled
         if before_grasp is not None:
             picks[before_grasp.sequence] = before_grasp
-        if active.goal.predicate == Predicate.PLACED and (gripper_width(recent[-1].observation) or 0) >= OPEN_GRIP_M:
+        if (active.goal.predicate == Predicate.PLACED and not settled_placement
+                and (gripper_width(recent[-1].observation) or 0) >= OPEN_GRIP_M):
             for before, after in zip(reversed(recent[:-1]), reversed(recent[1:]), strict=True):
                 width = gripper_width(before.observation)
                 if width is None or before.sequence + 1 != after.sequence:
@@ -495,7 +505,14 @@ class EvidenceGate:
         if any(facet not in support for facet in required):
             return Check(Outcome.UNKNOWN, "incomplete_evidence")
         last = end
-        if rechecking_placement:
+        if goal.predicate == Predicate.PLACED and Facet.SUPPORTED in required:
+            placement = {Facet.IDENTITY, Facet.DESTINATION, Facet.SUPPORTED}
+            if not placement <= current:
+                return Check(Outcome.UNKNOWN, "placement_not_current", hand_clear=hand_clear)
+            if min(support[Facet.SUPPORTED]) > end - PLACEMENT_SETTLE_STEPS:
+                return Check(Outcome.UNKNOWN, "placement_not_settled", hand_clear=hand_clear)
+            first = end
+        elif rechecking_placement:
             first = end
         elif goal.predicate == Predicate.PLACED:
             release = min((step for step in support[Facet.RELEASE]

@@ -84,7 +84,13 @@ class IntentGate:
             active_step = executor.active.step if executor.active is not None else memory.progress
             final_hold = (candidate.mode == "hold_position"
                           and candidate.step + 1 == memory.progress == len(tree.plan.goals))
-            if candidate.step != active_step and not final_hold:
+            clearance_hold = False
+            if (candidate.mode == "hold_position" and executor.active is None
+                    and candidate.step + 1 == memory.progress < len(tree.plan.goals)
+                    and candidate.goal.predicate == Predicate.PLACED):
+                successor = tree.goal(memory.progress, memory)
+                clearance_hold = successor is not None and successor.closes(candidate.goal.destination)
+            if candidate.step != active_step and not (final_hold or clearance_hold):
                 return "recovery_requires_current_intent"
             command = executor.latest.observation.robot_state.get("gripper_command")
             return None if isinstance(command, (float, int)) and isfinite(command) else "gripper_command_unknown"
@@ -260,6 +266,12 @@ class Executive:
             except (RuntimeError, TimeoutError) as error:
                 self.log("global_plan_failed", error=type(error).__name__, reason=str(error))
                 await asyncio.sleep(0.25)
+                continue
+            unsupported = {goal.predicate for goal in plan.goals} - self.library.templates.keys()
+            if unsupported:
+                names = ", ".join(sorted(unsupported))
+                feedback = f"The active procedure library cannot verify {names}. Use its supported predicates."
+                self.log("global_plan_invalid", reason=feedback)
                 continue
             self.tree = IntentionTree(self.episode_id, plan, self.library, self.procedures)
             self.log("global_plan_prepared", plan=plan, usage=usage)
@@ -965,6 +977,7 @@ class Executive:
         frames = self.working.sample(
             sample_task, inspect=inspect, include_pour=Predicate.POURED in predicates,
             appearance_reference=sample_task.goal.predicate == Predicate.PLACED and identity_reference is not None,
+            settled_placement=any(Facet.SUPPORTED in self.library.templates[p].evidence for p in predicates),
         )
         fixture_reference = None
         if active.goal.predicate in {Predicate.OPENED, Predicate.CLOSED}:

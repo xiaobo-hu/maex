@@ -11,6 +11,7 @@ from types import SimpleNamespace
 import pytest
 from maex.executive import Executive, IntentGate, Limits
 from maex.executor import PI05, Executor
+from maex.libero_executive import LiberoExecutive
 from maex.memory import (
     Check,
     EpisodicMemory,
@@ -131,6 +132,66 @@ def test_gripper_still_at_occupied_width_blocks_placement_claim() -> None:
     required = LIBRARY.templates[Predicate.PLACED].evidence
     placement = claim(0, 20, required)
     assert EvidenceGate.check(window, placement, required).reason == "release_conflicts_with_gripper_state"
+
+
+def test_settled_placement_requires_current_identity_and_two_distinct_times() -> None:
+    active = ActiveTask(0, PLACEMENT, 1, 1, 0, 0, PI05)
+    window = EvidenceWindow(3, "ep", active, (frame(0), frame(10), frame(20)),
+                            ((0, PLACEMENT),), "", None)
+    required = (Facet.IDENTITY, Facet.DESTINATION, Facet.SUPPORTED)
+    single_time = claim(0, 20, required)
+    assert EvidenceGate.check(window, single_time, required).reason == "placement_not_settled"
+    supported = VisualSupport(facet=Facet.SUPPORTED, refs=("wrist_10", "front_20"))
+    settled = single_time.model_copy(update={"support": (*single_time.support[:2], supported)})
+    assert EvidenceGate.check(window, settled, required).outcome == Outcome.TRUE
+    stale = settled.model_copy(update={"support": (
+        settled.support[0], VisualSupport(facet=Facet.DESTINATION, refs=("front_10",)), supported,
+    )})
+    assert EvidenceGate.check(window, stale, required).reason == "placement_not_current"
+
+
+async def test_libero_native_controller_can_complete_while_initial_planner_is_pending() -> None:
+    planning_started = asyncio.Event()
+    task = "put the cookies in the microwave"
+
+    class TestPlanner:
+        async def plan(self, instruction, observation, feedback):
+            planning_started.set()
+            await asyncio.Future()
+
+    class TestPolicy:
+        async def infer(self, instruction, observation):
+            await planning_started.wait()
+            assert instruction == task
+            return [[0.0] * 7] * 5
+
+    class TestRobot:
+        async def execute_action_chunk(self, chunk, cancel_event):
+            return ExecutionFeedback("success", frame(1).observation, 1)
+
+    executor = Executor(TestRobot(), TestPolicy(), frame(0), EePoseAdjustmentConfig(), 20)
+    executive = LiberoExecutive(TestPlanner(), None, executor, LIBRARY, Limits(max_steps=10, wall_seconds=2))
+    result = await executive.run(task)
+    assert result.status == "success"
+    assert result.details["step"] == 1
+    assert result.details["model_calls"] == {"planner": 1, "observer": 0, "vla": 1}
+    assert any(event["event"] == "request_cancelled" for event in result.details["journal"])
+
+
+def test_native_placement_can_hold_before_committing_closure() -> None:
+    observation = frame(20)
+    observation.observation.robot_state["gripper_command"] = -1.0
+    executor = Executor(None, None, observation, EePoseAdjustmentConfig(), 20)
+    executive = LiberoExecutive(None, None, executor, LIBRARY, Limits())
+    executive.tree = IntentionTree(executive.episode_id, Plan(goals=(PLACEMENT, CLOSURE)), LIBRARY)
+    placement = Fact(0, PLACEMENT, 0, 20, 20, 1, ("front_20",))
+    executive.memory.record(0, 20, Check(Outcome.TRUE, "verified", placement))
+    assert not executive.transition(1)
+    executive.prepare_native_handoff()
+    assert executor.active is not None and executor.active.step == 0 and executor.active.mode == "hold_position"
+    assert not executive.transition(1)
+    executive.memory.record(0, 20, Check(Outcome.UNKNOWN, "occluded", hand_clear=True))
+    assert executive.transition(1)
 
 
 def test_pour_cycle_needs_two_times_and_is_not_counted_twice() -> None:

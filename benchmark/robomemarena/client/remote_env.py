@@ -23,10 +23,12 @@ class RemoteRoboMemArenaEnv:
         *,
         host: str = "127.0.0.1",
         port: int = 8001,
+        rpc_timeout: float | None = None,
     ) -> None:
         self._config = config or RoboMemArenaConfig()
         self._socket = connect(f"ws://{host}:{port}", compression=None, max_size=None)
         self._task_description = ""
+        self._rpc_timeout = rpc_timeout
 
     @property
     def task_description(self) -> str:
@@ -122,7 +124,8 @@ class RemoteRoboMemArenaEnv:
     ) -> dict[str, object]:
         request_id = str(uuid4())
         self._socket.send(pack_message({"id": request_id, "method": method, "params": params or {}}))
-        response = unpack_message(self._socket.recv())
+        wire = self._socket.recv() if self._rpc_timeout is None else self._socket.recv(timeout=self._rpc_timeout)
+        response = unpack_message(wire)
         if response.get("id") != request_id:
             raise RpcError("RoboMemArena RPC response id does not match request")
         if response.get("ok") is not True:

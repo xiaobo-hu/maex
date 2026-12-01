@@ -237,16 +237,20 @@ class Planner:
         timeout: float,
         *,
         task_example: Plan | None = None,
+        plan_prompt: str = PLAN_PROMPT,
+        use_checkpoint_reference: bool = True,
     ) -> None:
         self.model = model
         self.stream = stream
         self.options = options
         self.timeout = timeout
         self.task_example = task_example
+        self.plan_prompt = plan_prompt
+        self.use_checkpoint_reference = use_checkpoint_reference
 
     async def plan(self, task: str, observation: Observation, feedback: str = "") -> tuple[Plan, Usage]:
         """提交全局约束，初始化有序目标。"""
-        reference = task_primitive_reference(task)
+        reference = task_primitive_reference(task) if self.use_checkpoint_reference else None
         context = f"Task\n{task}"
         if reference:
             context = f"{context}\n\n{reference}"
@@ -259,7 +263,7 @@ class Planner:
             )
         if feedback:
             context = f"{context}\n\nRevise the previous proposal to fix these validation errors:\n{feedback}"
-        plan, usage = await self.ask("create_intention_tree", Plan, PLAN_PROMPT, context, observation)
+        plan, usage = await self.ask("create_intention_tree", Plan, self.plan_prompt, context, observation)
         if (reference and len(plan.goals) > 1 and plan.goals[-1].predicate == Predicate.CLOSED
                 and not re.search(r"\b(?:close[ds]?|closing|shut(?:ting)?)\b", task, re.IGNORECASE)):
             plan = plan.model_copy(update={"goals": plan.goals[:-1]})
@@ -390,9 +394,10 @@ class Planner:
 class Observer:
     """识别多视角时间窗口中的事件，返回候选事实和证据引用。"""
 
-    def __init__(self, client: AsyncOpenAI, model: str) -> None:
+    def __init__(self, client: AsyncOpenAI, model: str, *, system_prompt: str = VERIFY_PROMPT) -> None:
         self.client = client
         self.model = model
+        self.system_prompt = system_prompt
 
     async def verify(self, window: EvidenceWindow) -> tuple[Assessment, Usage]:
         """使用 vLLM 的 JSON Schema 返回只读判断。"""
@@ -453,7 +458,7 @@ class Observer:
                     ))
         result = await self.client.chat.completions.create(
             model=self.model,
-            messages=[{"role": "system", "content": VERIFY_PROMPT}, {"role": "user", "content": content}],
+            messages=[{"role": "system", "content": self.system_prompt}, {"role": "user", "content": content}],
             temperature=0,
             max_tokens=700,
             response_format={"type": "json_schema", "json_schema": {

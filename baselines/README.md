@@ -6,6 +6,7 @@
 | GAMMA | [`4370cdc`](https://github.com/1999Lyd/GAMMA/tree/4370cdc) | [GAMMA v1](GAMMA-2610.12793v1.pdf) | 上游 RoboMemArena 子任务序列与机械核验，本地 SAM3、Qwen writer 和 benchmark 发布的 π₀.₅ |
 | RPent | [`24541d6`](https://github.com/RLinf/RPent/tree/24541d6) | [Harness VLA v5](Harness-VLA-2607.08448v5.pdf) | 现有 RoboMemArena 适配使用官方 Toolkit、SAM3 和 RLinf π₀.₅ |
 | REA | [`56dcda8`](https://github.com/InfRec-Cardinal/REA/tree/56dcda8) | [REA v1](REA-2610.42053v1.pdf) | 原框架的 `python-robot` 接入，支持整任务 π₀.₅ 或 chat 选择子指令 |
+| Spotter | [`7870559`](https://github.com/zqc3117/Spotter/tree/7870559354b77e845f7bb72f6f4ea7bddf5e195c) | [上游说明](Spotter/README_zh.md) | 已配置客户端环境。接入 RoboMemArena 的评测适配器待实现 |
 
 RPent 选用项目现有 Harness VLA 适配的固定提交。REA 环境可供后续路由策略接入，当前仿真动作接口为 `vla_chunk`。REA 论文的 LIBERO-Pro 程序池与 RoboTwin 选择器需要各自论文场景的候选策略。
 
@@ -62,6 +63,12 @@ bash baselines/robomemarena/run.sh volo --task 1 --seed 50 --max-steps 45 --enab
 
 ### GAMMA
 
+论文对照批次采用 `GAMMA-RoboMemArena-DeepSeek`，由 DeepSeek 根据初始双视角和共享静态原语参考生成固定子目标序列。每个回合拥有独立的原生记忆和核验状态。SAM3 与 Qwen writer 按原生十步窗口工作，达到 100 次 writer 请求后继续运行 SAM3 和机械核验。
+
+批次沿用 MAEX 的 900 秒和 2,500 步上限，复用常驻 π₀.₅ 和 Qwen 服务。逐局的 DeepSeek 请求与 VLA 发包时间保存在 `requests.jsonl`，GAMMA writer、视觉检测和核验记录保存在 `gamma_ticks.jsonl`。从仓库根目录运行该批次归档中的 `provenance/run_and_report.sh`，可续跑缺失的 Task 与 seed 并生成正式报告。 [实验口径](../paper_result/MAEX_RoboMemArena_实验规划与指标.md)
+
+无墙钟上限的 Qwen3.5-9B 批次在独立配置中将 `budgets.wall_seconds` 设为 `null`，逐局继续采集真实墙钟并保留 2,500 物理步上限。单次 RPC 超时和持续无日志进展触发同 Task、同 seed 的基础设施重试。
+
 使用 `vla`、`qwen` 和 GAMMA agent。GAMMA 的原生评测入口在自己的进程中创建 MuJoCo 环境。
 
 ```bash
@@ -109,6 +116,22 @@ bash baselines/robomemarena/run.sh rpent --task 1 --seed 50 --explore \
 REA_RMA_MAX_PHYSICAL_STEPS=2 bash baselines/robomemarena/run.sh rea --steps 1 \
   --output baselines/runs/rea-smoke
 ```
+
+### Spotter
+
+客户端使用 `Spotter/.venvs/robomemarena` 中的 Python 3.11。环境配置指向常驻的 Qwen3.5-9B 和种子化 π₀.₅ 服务。`SPOTTER_QWEN_MODEL` 是服务注册的模型名，判别命令通过 `--model` 接收，筛查在导入后通过 `screener.MODEL` 设置。上游原生运行按各自说明配置 RoboCasa、RoboTwin 或 RoboDojo。 [模型端点配置](robomemarena/spotter.env) · [上游说明](Spotter/README_zh.md)
+
+从仓库根目录重建客户端环境并检查依赖。
+
+```bash
+uv venv --python .venv/bin/python baselines/Spotter/.venvs/robomemarena
+source baselines/robomemarena/spotter.env
+uv pip sync --python "$SPOTTER_PYTHON" baselines/robomemarena/spotter-requirements.txt
+uv pip check --python "$SPOTTER_PYTHON"
+"$SPOTTER_PYTHON" baselines/Spotter/recovery_explore/cli/qwen_call.py --help
+```
+
+接口验证使用 RoboMemArena Task 02、seed 100 的初始观测。共享 π₀.₅ 返回 10 个有限的七维动作，Spotter 筛查返回有效风险分数，判别 CLI 返回可解析 JSON。
 
 ## 短程验证
 

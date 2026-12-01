@@ -1,0 +1,9 @@
+# Spotter 客户端和视觉／几何工具使用独立的 Python 3.11 环境。
+msgpack==1.2.1
+numpy==2.2.6
+opencv-python-headless==4.12.0.88
+Pillow==12.0.0
+PyYAML==6.0.3
+scipy==1.15.3
+typing-extensions==4.15.0
+websockets==13.1

@@ -1,0 +1,261 @@
+version,suite,task,instruction,episodes,successes,sr_pct,mean_steps,p50_seconds,p90_seconds,mean_seconds,delta_sr_pp_vs_pi05,delta_steps_vs_pi05,delta_seconds_vs_pi05
+pi05,long-swap,0,put both the alphabet soup and the tomato sauce in the basket,10,0,0,520,71.7,72.86,71.86,0,0,0.0
+pi05,long-swap,1,put both the cream cheese box and the butter in the basket,10,1,10.0,517.8,68.44,71.73,69.19,0.0,0.0,0.0
+pi05,long-swap,2,turn on the stove and put the moka pot on it,10,0,0,520,70.69,74.36,71.29,0,0,0.0
+pi05,long-swap,3,put the black bowl in the bottom drawer of the cabinet and close it,10,0,0,520,72.45,73.45,72.27,0,0,0.0
+pi05,long-swap,4,put the white mug on the left plate and put the yellow and white mug on the right plate,10,0,0,520,70.64,71.49,70.44,0,0,0.0
+pi05,long-swap,5,pick up the book and place it in the back compartment of the caddy,10,4,40.0,396.4,67.8,70.69,53.04,0.0,0.0,0.0
+pi05,long-swap,6,put the white mug on the plate and put the chocolate pudding to the right of the plate,10,0,0,520,71.18,73.61,70.62,0,0,0.0
+pi05,long-swap,7,put both the alphabet soup and the cream cheese box in the basket,10,0,0,520,70.86,71.52,70.62,0,0,0.0
+pi05,long-swap,8,put both moka pots on the stove,10,0,0,520,71.65,73.01,71.19,0,0,0.0
+pi05,long-swap,9,put the yellow and white mug in the microwave and close it,10,0,0,520,69.17,73.11,68.96,0,0,0.0
+pi05,long-task,0,put both the cream cheese and the tomato sauce in the basket,10,0,0,520,76.16,80.17,75.57,0,0,0.0
+pi05,long-task,1,put both the alphabet soup and the butter in the basket,10,10,100,284.7,35.03,56.42,39.65,0,0.0,0.0
+pi05,long-task,2,turn on the stove and put the pan on it,10,9,90.0,291.4,36.19,46.98,40.5,0.0,0.0,0.0
+pi05,long-task,3,put the bottle in the bottom drawer of the cabinet and close it,10,0,0,520,70.9,75.05,71.9,0,0,0.0
+pi05,long-task,4,put the yellow and white mug on the left plate and put the white mug on the right plate,10,0,0,520,72.97,74.78,72.83,0,0,0.0
+pi05,long-task,5,pick up the cup and place it in the back compartment of the caddy,10,8,80.0,296.6,31.39,73.37,41.23,0.0,0.0,0.0
+pi05,long-task,6,put the red mug on the plate and put the chocolate pudding to the right of the plate,10,8,80.0,382.4,53.66,72.25,53.04,0.0,0.0,0.0
+pi05,long-task,7,put both the ketchup and the cream cheese box in the basket,10,6,60.0,446.8,62.16,72.06,61.77,0.0,0.0,0.0
+pi05,long-task,8,put the left moka pot on the stove,10,5,50.0,377.5,53.5,71.0,49.64,0.0,0.0,0.0
+pi05,long-task,9,put the white mug in the microwave and close it,10,0,0,520,71.71,74.3,71.61,0,0,0.0
+v00,long-swap,0,put both the alphabet soup and the tomato sauce in the basket,10,0,0,520,154.57,175.07,157.64,0,0,85.78
+v00,long-swap,1,put both the cream cheese box and the butter in the basket,10,2,20.0,481.2,153.17,202.66,152.55,10.0,-36.6,83.36
+v00,long-swap,2,turn on the stove and put the moka pot on it,10,0,0,520,117.2,122.33,117.32,0,0,46.03
+v00,long-swap,3,put the black bowl in the bottom drawer of the cabinet and close it,10,0,0,493.4,121.92,185.21,137.52,0,-26.6,65.25
+v00,long-swap,4,put the white mug on the left plate and put the yellow and white mug on the right plate,10,0,0,494.3,132.63,165.22,137.15,0,-25.7,66.71
+v00,long-swap,5,pick up the book and place it in the back compartment of the caddy,10,2,20.0,447.6,151.8,190.49,139.66,-20.0,51.2,86.62
+v00,long-swap,6,put the white mug on the plate and put the chocolate pudding to the right of the plate,10,0,0,494,128.49,181.7,136.82,0,-26,66.2
+v00,long-swap,7,put both the alphabet soup and the cream cheese box in the basket,10,1,10.0,515.2,149.3,166.13,143.31,10.0,-4.8,72.69
+v00,long-swap,8,put both moka pots on the stove,10,0,0,520,138.28,174.88,145.67,0,0,74.48
+v00,long-swap,9,put the yellow and white mug in the microwave and close it,10,0,0,491,133.19,138.29,125.62,0,-29,56.65
+v00,long-task,0,put both the cream cheese and the tomato sauce in the basket,10,6,60.0,382,88.03,144.86,104.84,60.0,-138,29.28
+v00,long-task,1,put both the alphabet soup and the butter in the basket,10,1,10.0,516,154.2,179.56,158.51,-90.0,231.3,118.86
+v00,long-task,2,turn on the stove and put the pan on it,10,1,10.0,498.1,115.91,127.81,114.16,-80.0,206.7,73.66
+v00,long-task,3,put the bottle in the bottom drawer of the cabinet and close it,10,0,0,520,121.44,158.07,128.87,0,0,56.97
+v00,long-task,4,put the yellow and white mug on the left plate and put the white mug on the right plate,10,0,0,520,141.08,144.8,137.01,0,0,64.19
+v00,long-task,5,pick up the cup and place it in the back compartment of the caddy,10,4,40.0,393.8,107.53,154.81,103.49,-40.0,97.2,62.27
+v00,long-task,6,put the red mug on the plate and put the chocolate pudding to the right of the plate,10,6,60.0,390.1,88.87,167.85,111.18,-20.0,7.7,58.14
+v00,long-task,7,put both the ketchup and the cream cheese box in the basket,10,1,10.0,481.5,141.78,159.45,136.27,-50.0,34.7,74.49
+v00,long-task,8,put the left moka pot on the stove,10,0,0,474.4,132.65,150.7,129.64,-50.0,96.9,79.99
+v00,long-task,9,put the white mug in the microwave and close it,10,0,0,520,129.14,135.49,128.33,0,0,56.72
+v01,long-swap,0,put both the alphabet soup and the tomato sauce in the basket,10,0,0,518.8,95.21,110.87,97.92,0,-1.2,26.06
+v01,long-swap,1,put both the cream cheese box and the butter in the basket,10,1,10.0,508.6,94.17,96.74,90.69,0.0,-9.2,21.5
+v01,long-swap,2,turn on the stove and put the moka pot on it,10,0,0,520,92.1,95.14,91.22,0,0,19.94
+v01,long-swap,3,put the black bowl in the bottom drawer of the cabinet and close it,10,0,0,503,96.52,106.31,96.05,0,-17,23.79
+v01,long-swap,4,put the white mug on the left plate and put the yellow and white mug on the right plate,10,0,0,520,94.41,98.04,95.41,0,0,24.97
+v01,long-swap,5,pick up the book and place it in the back compartment of the caddy,10,4,40.0,386.1,90.25,105.8,68.26,0.0,-10.3,15.22
+v01,long-swap,6,put the white mug on the plate and put the chocolate pudding to the right of the plate,10,0,0,520,99.2,106.43,98.46,0,0,27.84
+v01,long-swap,7,put both the alphabet soup and the cream cheese box in the basket,10,0,0,520,95.02,99.93,93.91,0,0,23.3
+v01,long-swap,8,put both moka pots on the stove,10,0,0,520,96.44,115.11,100.24,0,0,29.05
+v01,long-swap,9,put the yellow and white mug in the microwave and close it,10,0,0,520,90.83,95.2,91.09,0,0,22.12
+v01,long-task,0,put both the cream cheese and the tomato sauce in the basket,10,0,0,520,101.53,107.85,102.84,0,0,27.27
+v01,long-task,1,put both the alphabet soup and the butter in the basket,10,10,100,255.6,43.22,48.28,43.79,0,-29.1,4.14
+v01,long-task,2,turn on the stove and put the pan on it,10,9,90.0,291,42.08,56.99,50.15,0.0,-0.4,9.65
+v01,long-task,3,put the bottle in the bottom drawer of the cabinet and close it,10,0,0,520,95.57,103.52,95.7,0,0,23.8
+v01,long-task,4,put the yellow and white mug on the left plate and put the white mug on the right plate,10,0,0,520,91.81,100.49,93.6,0,0,20.77
+v01,long-task,5,pick up the cup and place it in the back compartment of the caddy,10,9,90.0,233.1,29.71,45.52,36.1,10.0,-63.5,-5.12
+v01,long-task,6,put the red mug on the plate and put the chocolate pudding to the right of the plate,10,5,50.0,425.4,89.74,104.0,79.33,-30.0,43.0,26.29
+v01,long-task,7,put both the ketchup and the cream cheese box in the basket,10,1,10.0,509.5,98.09,111.46,98.11,-50.0,62.7,36.34
+v01,long-task,8,put the left moka pot on the stove,10,5,50.0,367.8,60.04,90.74,60.85,0.0,-9.7,11.21
+v01,long-task,9,put the white mug in the microwave and close it,10,0,0,518.1,90.35,93.02,90.11,0,-1.9,18.5
+v02,long-swap,0,put both the alphabet soup and the tomato sauce in the basket,10,0,0,520,95.87,107.81,99.37,0,0,27.51
+v02,long-swap,1,put both the cream cheese box and the butter in the basket,10,0,0,512.5,93.26,106.89,95.51,-10.0,-5.3,26.32
+v02,long-swap,2,turn on the stove and put the moka pot on it,10,0,0,520,89.85,91.75,88.12,0,0,16.83
+v02,long-swap,3,put the black bowl in the bottom drawer of the cabinet and close it,10,0,0,499,94.04,106.35,95.53,0,-21,23.26
+v02,long-swap,4,put the white mug on the left plate and put the yellow and white mug on the right plate,10,0,0,520,92.31,97.35,93.21,0,0,22.77
+v02,long-swap,5,pick up the book and place it in the back compartment of the caddy,10,4,40.0,414.7,90.16,95.39,73.0,0.0,18.3,19.96
+v02,long-swap,6,put the white mug on the plate and put the chocolate pudding to the right of the plate,10,0,0,520,92.98,98.94,93.48,0,0,22.86
+v02,long-swap,7,put both the alphabet soup and the cream cheese box in the basket,10,0,0,520,95.02,98.17,94.84,0,0,24.22
+v02,long-swap,8,put both moka pots on the stove,10,0,0,519.8,99.42,113.35,99.78,0,-0.2,28.59
+v02,long-swap,9,put the yellow and white mug in the microwave and close it,10,0,0,520,83.4,86.19,83.71,0,0,14.74
+v02,long-task,0,put both the cream cheese and the tomato sauce in the basket,10,9,90.0,344.7,91.25,105.69,96.25,90.0,-175.3,20.68
+v02,long-task,1,put both the alphabet soup and the butter in the basket,10,10,100,254.1,41.35,45.71,41.91,0,-30.6,2.27
+v02,long-task,2,turn on the stove and put the pan on it,10,9,90.0,296.6,41.03,67.31,50.12,0.0,5.2,9.62
+v02,long-task,3,put the bottle in the bottom drawer of the cabinet and close it,10,0,0,520,94.73,107.61,96.6,0,0,24.71
+v02,long-task,4,put the yellow and white mug on the left plate and put the white mug on the right plate,10,0,0,520,95.84,99.9,94.79,0,0,21.96
+v02,long-task,5,pick up the cup and place it in the back compartment of the caddy,10,10,100,266.5,35.66,59.68,40.44,20.0,-30.1,-0.78
+v02,long-task,6,put the red mug on the plate and put the chocolate pudding to the right of the plate,10,8,80.0,347.9,51.24,94.9,58.02,0.0,-34.5,4.99
+v02,long-task,7,put both the ketchup and the cream cheese box in the basket,10,3,30.0,487.7,91.83,97.64,88.36,-30.0,40.9,26.59
+v02,long-task,8,put the left moka pot on the stove,10,8,80.0,272,31.88,91.66,43.76,30.0,-105.5,-5.89
+v02,long-task,9,put the white mug in the microwave and close it,10,0,0,520,91.95,99.72,93.48,0,0,21.87
+v03,long-swap,0,put both the alphabet soup and the tomato sauce in the basket,10,0,0,520,94.35,103.23,96.98,0,0,25.12
+v03,long-swap,1,put both the cream cheese box and the butter in the basket,10,2,20.0,498.9,93.91,100.08,91.75,10.0,-18.9,22.56
+v03,long-swap,2,turn on the stove and put the moka pot on it,10,0,0,520,89.63,91.79,89.81,0,0,18.53
+v03,long-swap,3,put the black bowl in the bottom drawer of the cabinet and close it,10,0,0,517.6,95.01,111.46,98.78,0,-2.4,26.51
+v03,long-swap,4,put the white mug on the left plate and put the yellow and white mug on the right plate,10,0,0,520,95.06,98.53,95.93,0,0,25.49
+v03,long-swap,5,pick up the book and place it in the back compartment of the caddy,10,3,30.0,421.1,88.67,92.21,72.3,-10.0,24.7,19.26
+v03,long-swap,6,put the white mug on the plate and put the chocolate pudding to the right of the plate,10,0,0,520,92.63,96.34,92.05,0,0,21.44
+v03,long-swap,7,put both the alphabet soup and the cream cheese box in the basket,10,0,0,520,94.45,97.62,94.14,0,0,23.52
+v03,long-swap,8,put both moka pots on the stove,10,0,0,520,89.03,94.89,90.54,0,0,19.35
+v03,long-swap,9,put the yellow and white mug in the microwave and close it,10,0,0,520,81.97,88.47,83.16,0,0,14.19
+v03,long-task,0,put both the cream cheese and the tomato sauce in the basket,10,8,80.0,355.2,90.17,130.35,102.64,80.0,-164.8,27.07
+v03,long-task,1,put both the alphabet soup and the butter in the basket,10,10,100,268.2,42.72,48.48,43.54,0,-16.5,3.89
+v03,long-task,2,turn on the stove and put the pan on it,10,9,90.0,292.6,43.36,53.9,47.41,0.0,1.2,6.91
+v03,long-task,3,put the bottle in the bottom drawer of the cabinet and close it,10,0,0,520,98.17,106.45,98.5,0,0,26.6
+v03,long-task,4,put the yellow and white mug on the left plate and put the white mug on the right plate,10,0,0,520,92.21,97.4,93.15,0,0,20.33
+v03,long-task,5,pick up the cup and place it in the back compartment of the caddy,10,9,90.0,258.5,28.85,69.1,40.42,10.0,-38.1,-0.8
+v03,long-task,6,put the red mug on the plate and put the chocolate pudding to the right of the plate,10,7,70.0,374,65.85,97.41,66.84,-10.0,-8.4,13.8
+v03,long-task,7,put both the ketchup and the cream cheese box in the basket,10,2,20.0,485.4,93.87,99.39,89.48,-40.0,38.6,27.7
+v03,long-task,8,put the left moka pot on the stove,10,5,50.0,367.5,60.12,100.85,64.99,0.0,-10.0,15.35
+v03,long-task,9,put the white mug in the microwave and close it,10,0,0,520,91.32,101.3,93.49,0,0,21.88
+v04,long-swap,0,put both the alphabet soup and the tomato sauce in the basket,10,0,0,520,96.72,104.74,97.69,0,0,25.83
+v04,long-swap,1,put both the cream cheese box and the butter in the basket,10,2,20.0,497,97.23,107.68,96.9,10.0,-20.8,27.7
+v04,long-swap,2,turn on the stove and put the moka pot on it,10,0,0,520,98.57,102.1,96.01,0,0,24.73
+v04,long-swap,3,put the black bowl in the bottom drawer of the cabinet and close it,10,0,0,518.6,97.46,125.88,102.28,0,-1.4,30.01
+v04,long-swap,4,put the white mug on the left plate and put the yellow and white mug on the right plate,10,0,0,520,97.8,107.95,99.63,0,0,29.19
+v04,long-swap,5,pick up the book and place it in the back compartment of the caddy,10,4,40.0,418.9,91.89,98.02,73.43,0.0,22.5,20.39
+v04,long-swap,6,put the white mug on the plate and put the chocolate pudding to the right of the plate,10,0,0,520,98.09,105.07,97.42,0,0,26.8
+v04,long-swap,7,put both the alphabet soup and the cream cheese box in the basket,10,0,0,520,98.16,102.46,96.11,0,0,25.5
+v04,long-swap,8,put both moka pots on the stove,10,0,0,520,93.15,109.84,95.81,0,0,24.62
+v04,long-swap,9,put the yellow and white mug in the microwave and close it,10,0,0,520,88.9,102.6,92.09,0,0,23.12
+v04,long-task,0,put both the cream cheese and the tomato sauce in the basket,10,9,90.0,314.7,83.07,93.44,84.95,90.0,-205.3,9.38
+v04,long-task,1,put both the alphabet soup and the butter in the basket,10,10,100,257.5,42.72,46.59,42.94,0,-27.2,3.29
+v04,long-task,2,turn on the stove and put the pan on it,10,10,100,284.9,38.43,55.7,44.81,10.0,-6.5,4.31
+v04,long-task,3,put the bottle in the bottom drawer of the cabinet and close it,10,0,0,520,97.81,113.22,99.84,0,0,27.94
+v04,long-task,4,put the yellow and white mug on the left plate and put the white mug on the right plate,10,0,0,520,99.35,102.57,99.01,0,0,26.19
+v04,long-task,5,pick up the cup and place it in the back compartment of the caddy,10,10,100,215.6,31.18,36.69,31.32,20.0,-81.0,-9.91
+v04,long-task,6,put the red mug on the plate and put the chocolate pudding to the right of the plate,10,7,70.0,356.8,47.36,103.75,60.92,-10.0,-25.6,7.88
+v04,long-task,7,put both the ketchup and the cream cheese box in the basket,10,6,60.0,439.3,75.91,101.97,81.5,0.0,-7.5,19.73
+v04,long-task,8,put the left moka pot on the stove,10,7,70.0,307.2,33.96,92.25,51.21,20.0,-70.3,1.57
+v04,long-task,9,put the white mug in the microwave and close it,10,0,0,520,95.01,113.77,98.95,0,0,27.34
+v05,long-swap,0,put both the alphabet soup and the tomato sauce in the basket,10,0,0,520,96.16,123.28,101.76,0,0,29.9
+v05,long-swap,1,put both the cream cheese box and the butter in the basket,10,0,0,520,111.56,136.77,113.34,-10.0,2.2,44.15
+v05,long-swap,2,turn on the stove and put the moka pot on it,10,0,0,520,90.03,128.98,102.87,0,0,31.59
+v05,long-swap,3,put the black bowl in the bottom drawer of the cabinet and close it,10,0,0,520,114.69,120.79,107.89,0,0,35.62
+v05,long-swap,4,put the white mug on the left plate and put the yellow and white mug on the right plate,10,0,0,520,91.04,111.81,96.97,0,0,26.53
+v05,long-swap,5,pick up the book and place it in the back compartment of the caddy,10,2,20.0,451.6,94.65,99.11,81.18,-20.0,55.2,28.14
+v05,long-swap,6,put the white mug on the plate and put the chocolate pudding to the right of the plate,10,0,0,520,92.73,98.21,93.77,0,0,23.15
+v05,long-swap,7,put both the alphabet soup and the cream cheese box in the basket,10,0,0,520,92.49,101.26,94.09,0,0,23.48
+v05,long-swap,8,put both moka pots on the stove,10,0,0,520,91.48,99.78,93.29,0,0,22.1
+v05,long-swap,9,put the yellow and white mug in the microwave and close it,10,0,0,508.8,84.23,87.48,83.59,0,-11.2,14.62
+v05,long-task,0,put both the cream cheese and the tomato sauce in the basket,10,6,60.0,407.6,124.11,146.6,118.85,60.0,-112.4,43.29
+v05,long-task,1,put both the alphabet soup and the butter in the basket,10,10,100,255.1,50.28,60.89,49.22,0,-29.6,9.58
+v05,long-task,2,turn on the stove and put the pan on it,10,10,100,278.2,44.0,54.85,45.28,10.0,-13.2,4.78
+v05,long-task,3,put the bottle in the bottom drawer of the cabinet and close it,10,0,0,520,102.99,112.58,100.83,0,0,28.93
+v05,long-task,4,put the yellow and white mug on the left plate and put the white mug on the right plate,10,0,0,520,93.37,106.62,97.06,0,0,24.23
+v05,long-task,5,pick up the cup and place it in the back compartment of the caddy,10,10,100,203,31.45,42.56,33.62,20.0,-93.6,-7.61
+v05,long-task,6,put the red mug on the plate and put the chocolate pudding to the right of the plate,10,9,90.0,345.6,52.49,76.26,61.21,10.0,-36.8,8.17
+v05,long-task,7,put both the ketchup and the cream cheese box in the basket,10,4,40.0,466.2,96.39,100.41,88.15,-20.0,19.4,26.37
+v05,long-task,8,put the left moka pot on the stove,10,5,50.0,369.6,64.09,99.06,66.2,0.0,-7.9,16.55
+v05,long-task,9,put the white mug in the microwave and close it,10,0,0,520,97.48,107.46,97.96,0,0,26.35
+v06,long-swap,0,put both the alphabet soup and the tomato sauce in the basket,10,0,0,520,101.0,111.39,102.37,0,0,30.51
+v06,long-swap,1,put both the cream cheese box and the butter in the basket,10,1,10.0,509.9,101.34,117.52,103.54,0.0,-7.9,34.35
+v06,long-swap,2,turn on the stove and put the moka pot on it,10,0,0,520,89.6,95.56,88.93,0,0,17.65
+v06,long-swap,3,put the black bowl in the bottom drawer of the cabinet and close it,10,0,0,518.8,93.74,106.3,95.32,0,-1.2,23.05
+v06,long-swap,4,put the white mug on the left plate and put the yellow and white mug on the right plate,10,0,0,520,96.51,100.5,96.01,0,0,25.57
+v06,long-swap,5,pick up the book and place it in the back compartment of the caddy,10,2,20.0,457.5,89.64,90.58,77.63,-20.0,61.1,24.59
+v06,long-swap,6,put the white mug on the plate and put the chocolate pudding to the right of the plate,10,0,0,520,94.61,97.14,95.42,0,0,24.8
+v06,long-swap,7,put both the alphabet soup and the cream cheese box in the basket,10,0,0,520,91.74,99.42,93.87,0,0,23.25
+v06,long-swap,8,put both moka pots on the stove,10,0,0,520,92.87,121.1,99.14,0,0,27.95
+v06,long-swap,9,put the yellow and white mug in the microwave and close it,10,0,0,520,83.58,86.84,84.18,0,0,15.22
+v06,long-task,0,put both the cream cheese and the tomato sauce in the basket,10,9,90.0,325.9,83.25,110.32,91.03,90.0,-194.1,15.47
+v06,long-task,1,put both the alphabet soup and the butter in the basket,10,10,100,263.2,43.18,48.06,43.57,0,-21.5,3.92
+v06,long-task,2,turn on the stove and put the pan on it,10,9,90.0,296.3,38.96,66.15,46.2,0.0,4.9,5.7
+v06,long-task,3,put the bottle in the bottom drawer of the cabinet and close it,10,0,0,520,97.33,106.17,98.16,0,0,26.26
+v06,long-task,4,put the yellow and white mug on the left plate and put the white mug on the right plate,10,0,0,520,97.4,101.11,96.43,0,0,23.6
+v06,long-task,5,pick up the cup and place it in the back compartment of the caddy,10,8,80.0,307.8,38.29,89.82,52.75,0.0,11.2,11.52
+v06,long-task,6,put the red mug on the plate and put the chocolate pudding to the right of the plate,10,8,80.0,316,43.3,96.32,52.32,0.0,-66.4,-0.72
+v06,long-task,7,put both the ketchup and the cream cheese box in the basket,10,4,40.0,463.6,86.05,106.97,85.7,-20.0,16.8,23.92
+v06,long-task,8,put the left moka pot on the stove,10,7,70.0,307,34.03,94.29,50.49,20.0,-70.5,0.85
+v06,long-task,9,put the white mug in the microwave and close it,10,0,0,520,92.65,99.5,93.99,0,0,22.38
+v07,long-swap,0,put both the alphabet soup and the tomato sauce in the basket,10,0,0,520,97.69,102.78,98.74,0,0,26.88
+v07,long-swap,1,put both the cream cheese box and the butter in the basket,10,1,10.0,504.6,95.26,102.1,92.95,0.0,-13.2,23.76
+v07,long-swap,2,turn on the stove and put the moka pot on it,10,0,0,520,96.57,104.75,95.97,0,0,24.68
+v07,long-swap,3,put the black bowl in the bottom drawer of the cabinet and close it,10,0,0,519.5,100.38,107.75,99.51,0,-0.5,27.24
+v07,long-swap,4,put the white mug on the left plate and put the yellow and white mug on the right plate,10,0,0,520,97.15,106.38,98.16,0,0,27.72
+v07,long-swap,5,pick up the book and place it in the back compartment of the caddy,10,2,20.0,451.8,90.05,95.86,78.67,-20.0,55.4,25.63
+v07,long-swap,6,put the white mug on the plate and put the chocolate pudding to the right of the plate,10,0,0,520,97.14,103.12,98.85,0,0,28.23
+v07,long-swap,7,put both the alphabet soup and the cream cheese box in the basket,10,0,0,520,100.15,102.17,97.59,0,0,26.97
+v07,long-swap,8,put both moka pots on the stove,10,0,0,520,105.96,114.16,104.88,0,0,33.69
+v07,long-swap,9,put the yellow and white mug in the microwave and close it,10,0,0,520,99.27,104.52,99.39,0,0,30.42
+v07,long-task,0,put both the cream cheese and the tomato sauce in the basket,10,7,70.0,379.9,100.67,143.23,107.21,70.0,-140.1,31.65
+v07,long-task,1,put both the alphabet soup and the butter in the basket,10,10,100,242.7,44.46,46.45,43.34,0,-42.0,3.69
+v07,long-task,2,turn on the stove and put the pan on it,10,10,100,262.7,39.17,46.14,40.83,10.0,-28.7,0.33
+v07,long-task,3,put the bottle in the bottom drawer of the cabinet and close it,10,0,0,520,97.43,100.33,95.87,0,0,23.97
+v07,long-task,4,put the yellow and white mug on the left plate and put the white mug on the right plate,10,0,0,520,93.7,100.6,94.98,0,0,22.15
+v07,long-task,5,pick up the cup and place it in the back compartment of the caddy,10,9,90.0,256.2,30.96,50.15,39.46,10.0,-40.4,-1.77
+v07,long-task,6,put the red mug on the plate and put the chocolate pudding to the right of the plate,10,7,70.0,384.3,60.34,99.8,69.63,-10.0,1.9,16.59
+v07,long-task,7,put both the ketchup and the cream cheese box in the basket,10,5,50.0,447.6,77.67,99.62,81.06,-10.0,0.8,19.28
+v07,long-task,8,put the left moka pot on the stove,10,8,80.0,278.5,32.4,91.22,44.07,30.0,-99.0,-5.57
+v07,long-task,9,put the white mug in the microwave and close it,10,0,0,520,98.56,103.22,98.3,0,0,26.69
+v08,long-swap,0,put both the alphabet soup and the tomato sauce in the basket,10,0,0,520,99.22,107.18,100.23,0,0,28.37
+v08,long-swap,1,put both the cream cheese box and the butter in the basket,10,2,20.0,502.3,94.67,100.84,93.34,10.0,-15.5,24.15
+v08,long-swap,2,turn on the stove and put the moka pot on it,10,0,0,520,92.07,95.04,91.1,0,0,19.82
+v08,long-swap,3,put the black bowl in the bottom drawer of the cabinet and close it,10,0,0,519.4,95.64,101.5,96.48,0,-0.6,24.22
+v08,long-swap,4,put the white mug on the left plate and put the yellow and white mug on the right plate,10,1,10.0,511.7,93.13,99.68,92.54,10.0,-8.3,22.1
+v08,long-swap,5,pick up the book and place it in the back compartment of the caddy,10,1,10.0,487.3,91.51,96.52,86.64,-30.0,90.9,33.6
+v08,long-swap,6,put the white mug on the plate and put the chocolate pudding to the right of the plate,10,0,0,520,93.34,97.53,94.85,0,0,24.24
+v08,long-swap,7,put both the alphabet soup and the cream cheese box in the basket,10,0,0,520,93.18,98.54,93.09,0,0,22.47
+v08,long-swap,8,put both moka pots on the stove,10,0,0,520,89.46,90.97,89.1,0,0,17.91
+v08,long-swap,9,put the yellow and white mug in the microwave and close it,10,0,0,518,86.24,89.46,85.61,0,-2,16.65
+v08,long-task,0,put both the cream cheese and the tomato sauce in the basket,10,9,90.0,340.9,83.66,122.62,92.32,90.0,-179.1,16.76
+v08,long-task,1,put both the alphabet soup and the butter in the basket,10,10,100,272.9,42.75,49.98,46.93,0,-11.8,7.28
+v08,long-task,2,turn on the stove and put the pan on it,10,10,100,275.9,45.14,59.2,44.87,10.0,-15.5,4.37
+v08,long-task,3,put the bottle in the bottom drawer of the cabinet and close it,10,0,0,520,96.27,107.64,98.73,0,0,26.83
+v08,long-task,4,put the yellow and white mug on the left plate and put the white mug on the right plate,10,0,0,520,94.29,102.33,96.19,0,0,23.36
+v08,long-task,5,pick up the cup and place it in the back compartment of the caddy,10,8,80.0,312.3,45.03,88.96,50.24,0.0,15.7,9.01
+v08,long-task,6,put the red mug on the plate and put the chocolate pudding to the right of the plate,10,4,40.0,419.4,94.74,104.72,77.13,-40.0,37.0,24.09
+v08,long-task,7,put both the ketchup and the cream cheese box in the basket,10,3,30.0,500.9,91.81,102.11,91.24,-30.0,54.1,29.46
+v08,long-task,8,put the left moka pot on the stove,10,5,50.0,365,62.7,117.63,68.05,0.0,-12.5,18.41
+v08,long-task,9,put the white mug in the microwave and close it,10,0,0,520,94.66,100.48,97.05,0,0,25.44
+v09,long-swap,0,put both the alphabet soup and the tomato sauce in the basket,10,0,0,515,98.63,116.2,102.85,0,-5,30.99
+v09,long-swap,1,put both the cream cheese box and the butter in the basket,10,1,10.0,518.4,93.61,121.05,98.46,0.0,0.6,29.27
+v09,long-swap,2,turn on the stove and put the moka pot on it,10,0,0,520,94.61,97.65,92.11,0,0,20.82
+v09,long-swap,3,put the black bowl in the bottom drawer of the cabinet and close it,10,0,0,506.5,93.39,105.73,96.25,0,-13.5,23.98
+v09,long-swap,4,put the white mug on the left plate and put the yellow and white mug on the right plate,10,2,20.0,497.5,102.7,111.26,97.41,20.0,-22.5,26.97
+v09,long-swap,5,pick up the book and place it in the back compartment of the caddy,10,5,50.0,361.9,63.15,94.39,61.16,10.0,-34.5,8.12
+v09,long-swap,6,put the white mug on the plate and put the chocolate pudding to the right of the plate,10,0,0,520,93.68,98.79,93.22,0,0,22.6
+v09,long-swap,7,put both the alphabet soup and the cream cheese box in the basket,10,0,0,520,95.17,98.3,93.78,0,0,23.17
+v09,long-swap,8,put both moka pots on the stove,10,0,0,520,92.24,95.03,91.74,0,0,20.55
+v09,long-swap,9,put the yellow and white mug in the microwave and close it,10,0,0,520,88.22,90.66,87.18,0,0,18.22
+v09,long-task,0,put both the cream cheese and the tomato sauce in the basket,10,9,90.0,316.8,90.82,111.05,96.6,90.0,-203.2,21.03
+v09,long-task,1,put both the alphabet soup and the butter in the basket,10,9,90.0,272.7,40.7,49.0,45.81,-10.0,-12.0,6.17
+v09,long-task,2,turn on the stove and put the pan on it,10,9,90.0,279.6,37.9,53.0,45.02,0.0,-11.8,4.52
+v09,long-task,3,put the bottle in the bottom drawer of the cabinet and close it,10,0,0,520,99.86,112.72,100.49,0,0,28.59
+v09,long-task,4,put the yellow and white mug on the left plate and put the white mug on the right plate,10,0,0,520,93.92,102.74,96.18,0,0,23.35
+v09,long-task,5,pick up the cup and place it in the back compartment of the caddy,10,9,90.0,337.2,59.3,76.54,54.4,10.0,40.6,13.18
+v09,long-task,6,put the red mug on the plate and put the chocolate pudding to the right of the plate,10,8,80.0,377.9,53.5,94.27,64.95,0.0,-4.5,11.91
+v09,long-task,7,put both the ketchup and the cream cheese box in the basket,10,3,30.0,479.8,99.39,106.53,93.07,-30.0,33.0,31.3
+v09,long-task,8,put the left moka pot on the stove,10,7,70.0,332.9,34.45,84.61,51.45,20.0,-44.6,1.81
+v09,long-task,9,put the white mug in the microwave and close it,10,0,0,520,93.5,103.96,93.92,0,0,22.31
+v10,long-swap,0,put both the alphabet soup and the tomato sauce in the basket,10,0,0,514.3,127.97,135.78,127.54,0,-5.7,55.68
+v10,long-swap,1,put both the cream cheese box and the butter in the basket,10,3,30.0,491.6,122.88,134.42,118.47,20.0,-26.2,49.28
+v10,long-swap,2,turn on the stove and put the moka pot on it,10,0,0,520,123.27,129.42,123.02,0,0,51.74
+v10,long-swap,3,put the black bowl in the bottom drawer of the cabinet and close it,10,0,0,520,123.22,127.13,123.31,0,0,51.04
+v10,long-swap,4,put the white mug on the left plate and put the yellow and white mug on the right plate,10,0,0,520,125.65,128.76,124.82,0,0,54.38
+v10,long-swap,5,pick up the book and place it in the back compartment of the caddy,10,3,30.0,424.5,115.19,127.67,96.82,-10.0,28.1,43.78
+v10,long-swap,6,put the white mug on the plate and put the chocolate pudding to the right of the plate,10,0,0,520,131.25,137.46,128.59,0,0,57.97
+v10,long-swap,7,put both the alphabet soup and the cream cheese box in the basket,10,0,0,520,123.5,134.78,122.49,0,0,51.87
+v10,long-swap,8,put both moka pots on the stove,10,0,0,520,116.43,126.77,116.99,0,0,45.8
+v10,long-swap,9,put the yellow and white mug in the microwave and close it,10,0,0,520,97.04,101.72,96.24,0,0,27.28
+v10,long-task,0,put both the cream cheese and the tomato sauce in the basket,10,10,100,304.1,99.98,122.08,103.41,100,-215.9,27.85
+v10,long-task,1,put both the alphabet soup and the butter in the basket,10,10,100,249.9,42.24,68.83,47.68,0,-34.8,8.03
+v10,long-task,2,turn on the stove and put the pan on it,10,10,100,274.3,47.99,80.66,57.85,10.0,-17.1,17.35
+v10,long-task,3,put the bottle in the bottom drawer of the cabinet and close it,10,0,0,520,109.48,145.48,116.44,0,0,44.54
+v10,long-task,4,put the yellow and white mug on the left plate and put the white mug on the right plate,10,0,0,520,116.12,146.92,122.38,0,0,49.56
+v10,long-task,5,pick up the cup and place it in the back compartment of the caddy,10,9,90.0,256.4,47.27,64.19,51.37,10.0,-40.2,10.14
+v10,long-task,6,put the red mug on the plate and put the chocolate pudding to the right of the plate,10,6,60.0,387.4,87.44,139.02,92.72,-20.0,5.0,39.69
+v10,long-task,7,put both the ketchup and the cream cheese box in the basket,10,1,10.0,487.8,118.08,128.41,115.74,-50.0,41.0,53.97
+v10,long-task,8,put the left moka pot on the stove,10,7,70.0,313.8,47.86,129.58,70.58,20.0,-63.7,20.94
+v10,long-task,9,put the white mug in the microwave and close it,10,0,0,520,120.36,127.82,120.97,0,0,49.36
+v11,long-swap,0,put both the alphabet soup and the tomato sauce in the basket,10,0,0,518.8,110.71,139.36,115.14,0,-1.2,43.28
+v11,long-swap,1,put both the cream cheese box and the butter in the basket,10,1,10.0,510.8,94.79,103.07,94.95,0.0,-7.0,25.76
+v11,long-swap,2,turn on the stove and put the moka pot on it,10,0,0,520,100.5,104.87,98.93,0,0,27.65
+v11,long-swap,3,put the black bowl in the bottom drawer of the cabinet and close it,10,0,0,516.8,103.96,133.85,111.68,0,-3.2,39.41
+v11,long-swap,4,put the white mug on the left plate and put the yellow and white mug on the right plate,10,0,0,520,99.01,106.26,99.7,0,0,29.26
+v11,long-swap,5,pick up the book and place it in the back compartment of the caddy,10,5,50.0,355.6,59.92,98.34,62.14,10.0,-40.8,9.1
+v11,long-swap,6,put the white mug on the plate and put the chocolate pudding to the right of the plate,10,0,0,520,97.45,107.28,98.32,0,0,27.7
+v11,long-swap,7,put both the alphabet soup and the cream cheese box in the basket,10,0,0,520,95.98,102.32,96.07,0,0,25.45
+v11,long-swap,8,put both moka pots on the stove,10,0,0,520,97.31,108.55,100.21,0,0,29.02
+v11,long-swap,9,put the yellow and white mug in the microwave and close it,10,0,0,520,92.19,99.38,93.82,0,0,24.85
+v11,long-task,0,put both the cream cheese and the tomato sauce in the basket,10,8,80.0,363.9,102.45,154.69,111.74,80.0,-156.1,36.18
+v11,long-task,1,put both the alphabet soup and the butter in the basket,10,10,100,265.1,41.06,51.97,43.45,0,-19.6,3.8
+v11,long-task,2,turn on the stove and put the pan on it,10,10,100,269.2,42.32,48.04,42.5,10.0,-22.2,2.0
+v11,long-task,3,put the bottle in the bottom drawer of the cabinet and close it,10,0,0,520,108.27,118.9,105.4,0,0,33.5
+v11,long-task,4,put the yellow and white mug on the left plate and put the white mug on the right plate,10,0,0,520,93.96,101.27,93.94,0,0,21.11
+v11,long-task,5,pick up the cup and place it in the back compartment of the caddy,10,9,90.0,315.5,49.19,72.29,50.48,10.0,18.9,9.25
+v11,long-task,6,put the red mug on the plate and put the chocolate pudding to the right of the plate,10,6,60.0,393.2,58.13,108.6,71.52,-20.0,10.8,18.48
+v11,long-task,7,put both the ketchup and the cream cheese box in the basket,10,2,20.0,503.9,100.8,111.26,100.33,-40.0,57.1,38.56
+v11,long-task,8,put the left moka pot on the stove,10,7,70.0,299.8,32.59,98.16,50.9,20.0,-77.7,1.26
+v11,long-task,9,put the white mug in the microwave and close it,10,0,0,520,100.6,113.66,102.36,0,0,30.75

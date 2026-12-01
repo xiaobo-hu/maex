@@ -23,6 +23,7 @@ class Predicate(StrEnum):
     OPENED = "opened"
     CLOSED = "closed"
     POURED = "poured"
+    ACTIVATED = "activated"
 
 
 class Outcome(StrEnum):
@@ -39,6 +40,7 @@ class Facet(StrEnum):
     IDENTITY = "identity"
     EFFECT = "effect"
     RELEASE = "release"
+    SUPPORTED = "supported"
     DESTINATION = "destination"
     APERTURE = "aperture"
     PRIOR_GRASP = "prior_grasp"
